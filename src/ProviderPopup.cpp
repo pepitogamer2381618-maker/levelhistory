@@ -583,7 +583,8 @@ void ProviderPopup::onLevelIDSearch(CCObject *sender) {
     
     }
 
-    bool d = si->_input->getString().find_first_not_of("0123456789") == std::string::npos;
+    std::string inputText = si->_input->getString().c_str();
+    bool d = inputText.find_first_not_of("0123456789") == std::string::npos;
 
     if (!d) {
         FLAlertLayer::create("Error", "<cr>Level ID input should contain numbers only!</c>", "OK")->show();
