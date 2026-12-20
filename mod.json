@@ -11,22 +11,24 @@
     "name": "Level History",
     "developer": "dogotrigger",
     "description": "Look and play through deleted and outdated levels using GDHistory or other sources!",
-    "dependencies": [
-        {
-            "id": "hjfod.gmd-api",
-            "importance": "required",
-            "version": ">=1.4.1"
+    "dependencies": {
+        "hjfod.gmd-api": {
+            "version": ">=1.4.1",
+            "required": true
         },
-        {
-            "id": "geode.node-ids",
-            "importance": "required",
-            "version": ">=1.17.0"
+        "geode.node-ids": {
+            "version": ">=1.17.0",
+            "required": true
         }
-    ],
+    },
     "repository": "https://github.com/SergeyMC9730/levelhistory",
     "issues": {
         "url": "https://github.com/SergeyMC9730/levelhistory/issues",
         "info": "Any bugs with Level History should be reported here."
     },
-    "tags": ["online", "enhancement", "utility"]
+    "tags": [
+        "online",
+        "enhancement",
+        "utility"
+    ]
 }
